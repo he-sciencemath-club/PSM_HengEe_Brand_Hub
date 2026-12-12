@@ -10,11 +10,11 @@ Maintain one shared society design drive (Google Drive / OneDrive / Canva Brand 
 
 ```text
 PSM_HengEe_Brand_Hub/
-├── 00_Brand_Guidelines/           # Six Markdown guidelines (+ future PDF exports)
+├── 00_Brand_Guidelines/           # Six guidelines in English and Simplified Chinese (+ future PDF exports)
 ├── 01_Master_Logos/
 │   ├── Vector_Masters/            # Current full-lockup and profile-badge SVGs
 │   ├── PNG_Exports_Current/       # Current PNG exports; record background and variant in each filename
-│   ├── PNG_Exports_4096_Trimmed/  # Future verified 3861 × 3012 trimmed variants (V1–V5)
+│   ├── PNG_Exports_4096_Trimmed/  # Verified 4096-source exports with tight bounds where appropriate
 │   └── Legacy_Source_DoNotEdit/   # Preserved original 4096 × 4096 full-lockup PNG
 ├── 02_Approved_Fonts/             # Approved font files or license/source notes
 ├── 03_Poster_Templates/           # Editable Canva/Figma/AI files (A3, A4, 4:5 IG, 9:16 Story, Bunting)

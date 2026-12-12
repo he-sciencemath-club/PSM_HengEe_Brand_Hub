@@ -2,7 +2,7 @@
 
 **Official Visual Identity Guidelines**  
 **Organization:** Persatuan Sains & Matematik, Sekolah Menengah (J.K.) Heng Ee (`恒毅中学 数理学会`)  
-**Master Source Audited:** [`psm_heng_ee_full_lockup_source_4096.png`](../01_Master_Logos/Legacy_Source_DoNotEdit/psm_heng_ee_full_lockup_source_4096.png) (`4096 × 4096 px`, RGBA PNG)
+**Master Source Audited:** [`psm_heng_ee_full_lockup_source_4096.png`](../../01_Master_Logos/Legacy_Source_DoNotEdit/psm_heng_ee_full_lockup_source_4096.png) (`4096 × 4096 px`, RGBA PNG)
 
 ---
 
@@ -18,12 +18,12 @@ All color values, proportions, safe zones, and structural alerts in these guidel
 
 | File | Scope | Primary Audience | When to Use |
 | :--- | :--- | :--- | :--- |
-| **[`00_INDEX.md`](00_INDEX.md)** | Quick-reference cheat sheet, file map, and fast-start workflows | Everyone (Exco, Designers, Editors, Teacher Advisors) | Before starting any project |
-| **[`01_LOGO_BRAND_SYSTEM.md`](01_LOGO_BRAND_SYSTEM.md)** | Logo anatomy, master file audit (knockout & tilt alerts), derivative exports, clear space, lockups, and misuse rules | Graphic Designers, Video Editors | Placing, resizing, exporting, or correcting the logo |
-| **[`02_COLOR_TYPOGRAPHY_MOTIFS.md`](02_COLOR_TYPOGRAPHY_MOTIFS.md)** | Exact 5-color palette, CMYK/RGB/HEX specs, WCAG contrast rules, trilingual font stack, and the `60.8°` M-Slash & S-Arc visual motifs | Graphic Designers, Motion Designers | Setting colors, pairing fonts, building templates |
-| [`03_POSTER_GUIDELINES.md`](03_POSTER_GUIDELINES.md) | Print & social poster specs, grids, archetypes, and the step-by-step **Poster Amendment & Versioning Protocol** | Poster Designers, Publicity Team | Creating a new poster or updating an existing one |
-| [`04_VIDEO_PRODUCTION_GUIDELINES.md`](04_VIDEO_PRODUCTION_GUIDELINES.md) | Delivery specs, safe zones, **3 Opening (Intro) blueprints**, **3 Ending (Outro) blueprints**, lower thirds, audio, and video amendment workflows | Video Editors, Motion Designers, AV Crew | Producing reels, event promos, recaps, or assembly videos |
-| [`05_GOVERNANCE_QA_CHECKLISTS.md`](05_GOVERNANCE_QA_CHECKLISTS.md) | Folder taxonomy, naming conventions, co-branding rules, sign-off chain, errata protocol, and pre-flight QA checklists | Secretary, Design Lead, Video Lead, Guru Penasihat | Organizing drives, co-branding, and final pre-publish QA |
+| **[`00_INDEX.md`](00_INDEX.md)** / [简体中文](../ZH-CN/00_INDEX.md) | Quick-reference cheat sheet, file map, and fast-start workflows | Everyone (Exco, Designers, Editors, Teacher Advisors) | Before starting any project |
+| **[`01_LOGO_BRAND_SYSTEM.md`](01_LOGO_BRAND_SYSTEM.md)** / [简体中文](../ZH-CN/01_LOGO_BRAND_SYSTEM.md) | Logo anatomy, master file audit (knockout & tilt alerts), derivative exports, clear space, lockups, and misuse rules | Graphic Designers, Video Editors | Placing, resizing, exporting, or correcting the logo |
+| **[`02_COLOR_TYPOGRAPHY_MOTIFS.md`](02_COLOR_TYPOGRAPHY_MOTIFS.md)** / [简体中文](../ZH-CN/02_COLOR_TYPOGRAPHY_MOTIFS.md) | Exact 5-color palette, CMYK/RGB/HEX specs, WCAG contrast rules, trilingual font stack, and the `60.8°` M-Slash & S-Arc visual motifs | Graphic Designers, Motion Designers | Setting colors, pairing fonts, building templates |
+| [`03_POSTER_GUIDELINES.md`](03_POSTER_GUIDELINES.md) / [简体中文](../ZH-CN/03_POSTER_GUIDELINES.md) | Print & social poster specs, grids, archetypes, and the step-by-step **Poster Amendment & Versioning Protocol** | Poster Designers, Publicity Team | Creating a new poster or updating an existing one |
+| [`04_VIDEO_PRODUCTION_GUIDELINES.md`](04_VIDEO_PRODUCTION_GUIDELINES.md) / [简体中文](../ZH-CN/04_VIDEO_PRODUCTION_GUIDELINES.md) | Delivery specs, safe zones, **3 Opening (Intro) blueprints**, **3 Ending (Outro) blueprints**, lower thirds, audio, and video amendment workflows | Video Editors, Motion Designers, AV Crew | Producing reels, event promos, recaps, or assembly videos |
+| [`05_GOVERNANCE_QA_CHECKLISTS.md`](05_GOVERNANCE_QA_CHECKLISTS.md) / [简体中文](../ZH-CN/05_GOVERNANCE_QA_CHECKLISTS.md) | Folder taxonomy, naming conventions, co-branding rules, sign-off chain, errata protocol, and pre-flight QA checklists | Secretary, Design Lead, Video Lead, Guru Penasihat | Organizing drives, co-branding, and final pre-publish QA |
 
 ---
 

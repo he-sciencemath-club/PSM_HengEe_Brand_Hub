@@ -12,7 +12,7 @@ This specification defines technical standards, motion language, **Opening seque
 | **IG Reels / TikTok / YouTube Shorts** | `1080 × 1920` | `9 : 16` | `30 fps` / `60 fps` | H.264 `.mp4`, `12–18 Mbps`, Rec.709 | Keep logos, captions & lower thirds inside **`x: 80–900`**, **`y: 260–1480`** *(top 260 px = handle/status; right 180 px = like/comment icons; bottom 440 px = caption/audio ticker)* |
 | **Instagram Feed / Square Recap** | `1080 × 1350` (`4:5`) or `1080 × 1080` (`1:1`) | `4:5` / `1:1` | `30 fps` | H.264 `.mp4`, `10–15 Mbps` | `72 px` margin on all edges |
 
-> **Centering Rule for Motion Editors:** The preserved source PNG ([`psm_heng_ee_full_lockup_source_4096.png`](../01_Master_Logos/Legacy_Source_DoNotEdit/psm_heng_ee_full_lockup_source_4096.png), `4096 × 4096`) is offset horizontally by `~19.5 px` inside its transparent canvas. Import a verified trimmed `3861 × 3012` export (once created) or a centered SVG into Premiere, After Effects, DaVinci Resolve, or CapCut so geometric logo reveals align symmetrically.
+> **Centering Rule for Motion Editors:** The preserved source PNG ([`psm_heng_ee_full_lockup_source_4096.png`](../../01_Master_Logos/Legacy_Source_DoNotEdit/psm_heng_ee_full_lockup_source_4096.png), `4096 × 4096`) is offset horizontally by `~19.5 px` inside its transparent canvas. Import the verified trimmed [`3861 × 3012` PNG](../../01_Master_Logos/PNG_Exports_4096_Trimmed/psm_heng_ee_full_lockup_3861x3012_trimmed.png) or a centered SVG into Premiere, After Effects, DaVinci Resolve, or CapCut so geometric logo reveals align symmetrically.
 
 ---
 

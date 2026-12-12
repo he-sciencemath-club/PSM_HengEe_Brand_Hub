@@ -30,7 +30,7 @@ The official lockup fuses three tightly integrated components into a single lock
 
 ## 2. Master File Audit & Critical Engineering Alerts
 
-Inspecting the preserved source PNG ([`psm_heng_ee_full_lockup_source_4096.png`](../01_Master_Logos/Legacy_Source_DoNotEdit/psm_heng_ee_full_lockup_source_4096.png), `4096 × 4096 px`, 8-bit RGBA) reveals three technical characteristics every designer and video editor **must** handle properly:
+Inspecting the preserved source PNG ([`psm_heng_ee_full_lockup_source_4096.png`](../../01_Master_Logos/Legacy_Source_DoNotEdit/psm_heng_ee_full_lockup_source_4096.png), `4096 × 4096 px`, 8-bit RGBA) reveals three technical characteristics every designer and video editor **must** handle properly:
 
 ### Alert A — Transparent Knockout Interiors (Zero White Pixels)
 * The source PNG contains **zero opaque white (`#FFFFFF`) pixels**.
